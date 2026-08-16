@@ -48,7 +48,7 @@ Sonra `http://localhost:4173` açılır. (Doğrudan `index.html` çift tıklamak
 ## Bekleyen işler
 
 - Gerçek App Store / Google Play adresleri çıkınca hero + kapanış butonlarına bağlanmalı.
-- Alan adı belli olunca `og:image` mutlak URL yapılmalı, `og:url` + `twitter:image` eklenmeli.
+- Özel alan adına (ör. oyna.app) geçilirse `og:url`/`og:image` adresleri güncellenmeli.
 - İsteğe bağlı: fotoğrafları WebP/AVIF + `srcset` ile sunmak, logoyu SVG'ye vektörleştirmek.
 
 ## Bilinen erişilebilirlik sınırları (tasarım sisteminden gelir)
