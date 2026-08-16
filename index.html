@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OYNA — Maçı kur, kadroyu doldur, sahaya çık.</title>
+  <meta name="description" content="Halı saha rezervasyonu, maç kurma, kaleci ve hakem kiralama ile ödeme paylaşımı tek uygulamada. OYNA — yeni futbol ekosistemi.">
+  <meta name="theme-color" content="#201e1d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OYNA — Maçı kur, kadroyu doldur, sahaya çık.">
+  <meta property="og:description" content="Halı saha rezervasyonu, maç kurma, kaleci ve hakem kiralama ile ödeme paylaşımı tek uygulamada.">
+  <!-- Yayına alırken og:image mutlak URL olmalı (ör. https://oyna.app/assets/og-image.jpg) ve og:url eklenmeli -->
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar" data-nav>
+    <div class="topbar-desktop">
+      <nav class="topbar-nav" aria-label="Bölümler">
+        <a href="#roller">Roller</a>
+        <a href="#saha-sahibi">Saha sahibi</a>
+        <a href="#odeme">Güvenli ödeme</a>
+      </nav>
+      <img class="topbar-logo" src="assets/oyna-logo-flat.png" alt="OYNA logosu" width="1024" height="1024">
+      <span class="topbar-wordmark">OYNA</span>
+    </div>
+    <div class="topbar-mobile">
+      <img class="topbar-logo-m" src="assets/oyna-logo-flat.png" alt="OYNA logosu" width="1024" height="1024">
+      <span class="topbar-wordmark-m">OYNA</span>
+      <a href="#iletisim" class="btn btn-primary topbar-cta">İletişim</a>
+    </div>
+    <span class="topbar-progress" data-navprog aria-hidden="true"></span>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="hero-eyebrow-row">
+          <span class="eyebrow" data-r="up">Yeni futbol ekosistemi</span>
+          <span class="hero-contact-wrap" data-r="up" data-d="60"><a class="hero-contact-link" href="#iletisim">İletişim →</a></span>
+        </div>
+        <h1 class="hero-title">
+          <span class="line-mask"><span data-r="line" data-d="80">Maçı kur,</span></span>
+          <span class="line-mask"><span data-r="line" data-d="180">kadroyu doldur,</span></span>
+          <span class="line-mask"><span data-r="line" data-d="280">sahaya çık.</span></span>
+        </h1>
+        <p class="hero-lead" data-r="up" data-d="380">Halı saha rezervasyonu, maç kurma, kaleci ve hakem kiralama ile ödeme paylaşımı tek uygulamada.</p>
+        <div class="hero-actions" data-r="up" data-d="470">
+          <a href="#top" class="btn btn-primary">App Store'dan indir</a>
+          <a href="#top" class="btn btn-secondary">Google Play'den indir</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/oyna-logo-flat.png" alt="OYNA logosu" width="1024" height="1024">
+      </figure>
+    </section>
+
+    <div class="ticker" role="marquee" aria-label="MAÇI KUR / KADRO GELSİN / KALECİ VE HAKEM HAZIR / ÜCRET BÖLÜŞÜLDÜ">
+      <div class="ticker-track" aria-hidden="true">
+        <span>MAÇI KUR<i>/</i>KADRO GELSİN<i>/</i>KALECİ VE HAKEM HAZIR<i>/</i>ÜCRET BÖLÜŞÜLDÜ<i>/</i></span>
+        <span>MAÇI KUR<i>/</i>KADRO GELSİN<i>/</i>KALECİ VE HAKEM HAZIR<i>/</i>ÜCRET BÖLÜŞÜLDÜ<i>/</i></span>
+      </div>
+    </div>
+
+    <section class="band band-chalk">
+      <img data-par data-par-desktop src="assets/stadyum-duvari.jpeg" alt="Stadyum duvarında OYNA işareti" width="1376" height="768">
+      <span class="band-fade" aria-hidden="true"></span>
+      <div class="band-caption band-caption-desktop" data-r="maskL" data-d="120">
+        <div class="band-caption-label">Saha, senin sahan</div>
+        <div class="band-caption-title">Hafta ortası boş kalan saatler&nbsp;doluyor, isteyen oynuyor.</div>
+      </div>
+      <div class="band-caption-m band-caption-mobile">
+        <div class="band-caption-m-title">Boş saatler artık doluyor.</div>
+      </div>
+    </section>
+
+    <section id="roller" class="section">
+      <div class="section-head">
+        <div class="rule" data-r="rule"></div>
+        <h6 data-r="up">Roller</h6>
+        <h2 data-r="up" data-d="90">Aynı maçın üç tarafı.</h2>
+        <p class="section-intro" data-r="up" data-d="170">Her rol kendi ekranıyla gelir; maç tek yerde toplanır.</p>
+      </div>
+      <div class="role-grid">
+        <div class="role-cell" data-r="up">
+          <div class="role-title">Oyuncu</div>
+          <p>Maça katıl, takımını kur, taktik stüdyoda dizilişi çiz.</p>
+        </div>
+        <div class="role-cell" data-r="up">
+          <div class="role-title">Kaleci</div>
+          <p>Müsait saatlerini aç, teklif al, maç sonunda puanlan.</p>
+        </div>
+        <div class="role-cell" data-r="up">
+          <div class="role-title">Hakem</div>
+          <p>Lisansını doğrula, maç yönet, kazancını cüzdanda izle.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="saha-sahibi" class="section section-owner">
+      <div class="owner-grid">
+        <div class="owner-copy">
+          <div class="rule" data-r="rule"></div>
+          <h6 data-r="up">Saha sahibi</h6>
+          <h2 data-r="up" data-d="90">Takvimin, fiyatın ve tesis vitrinin tek panelde.</h2>
+          <p class="section-intro" data-r="up" data-d="170">Boş saatlerini OYNA oyuncularına aç; rezervasyon onayı ve ödeme takibi panelden yürür.</p>
+          <div class="owner-cta-wrap" data-r="up" data-d="250"><a href="#iletisim" class="btn btn-secondary owner-cta">Tesisini ekle</a></div>
+        </div>
+        <figure class="photo-frame owner-figure" data-r="mask" data-d="120">
+          <img data-zoom src="assets/saha-projektor.jpeg" alt="Gece projektörleri altında saha ve telde OYNA tabelası" width="2048" height="1143" loading="lazy">
+        </figure>
+      </div>
+      <div class="band band-owner-m">
+        <img src="assets/saha-projektor.jpeg" alt="" width="2048" height="1143" loading="lazy">
+        <div class="band-caption-m">
+          <div class="band-caption-m-label">Saha sahibi</div>
+          <div class="band-caption-m-title">Takvimin, fiyatın ve vitrinin tek panelde.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="odeme" class="section">
+      <div class="section-head">
+        <div class="rule" data-r="rule"></div>
+        <h6 data-r="up">Güvenli ödeme ve güvenilirlik</h6>
+        <h2 data-r="up" data-d="90">Para da, sözler de kayıt altında.</h2>
+        <p class="section-intro" data-r="up" data-d="170">Maç ücreti tek kişinin sırtında kalmaz; gelen gelmeyen belli olur.</p>
+      </div>
+      <div class="pay-grid">
+        <table class="table pay-table">
+          <tbody>
+            <tr data-r="row"><td class="pay-term">Bölüştürülmüş ödeme</td><td class="pay-def">Maç ücreti katılan oyuncular arasında paylaşılır.</td></tr>
+            <tr data-r="row"><td class="pay-term">Kaptan garantörlüğü</td><td class="pay-def">Eksik tutar güvenceye alınır, rezervasyon düşmez.</td></tr>
+            <tr data-r="row"><td class="pay-term">QR'lı dijital bilet</td><td class="pay-def">Tesiste rezervasyon kanıtı olarak gösterilir.</td></tr>
+            <tr data-r="row"><td class="pay-term">Fair Play skoru</td><td class="pay-def">Geç kalma ve maç iptali puanı düşürür.</td></tr>
+          </tbody>
+        </table>
+        <dl class="pay-list">
+          <div><dt>Bölüştürülmüş ödeme</dt><dd>Herkes kendi payını öder.</dd></div>
+          <div><dt>Kaptan garantörlüğü</dt><dd>Eksik tutar güvenceye alınır, rezervasyon düşmez.</dd></div>
+          <div><dt>QR'lı dijital bilet</dt><dd>Tesiste rezervasyon kanıtı.</dd></div>
+          <div><dt>Fair Play skoru</dt><dd>Geç kalma ve iptal puanı düşürür.</dd></div>
+        </dl>
+        <figure class="photo-frame pay-figure">
+          <img src="assets/amblem-kart.jpeg" alt="Krem kart üzerinde altın varak OYNA amblemi" width="2048" height="1143" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="iletisim" class="contact">
+      <figure class="contact-figure" data-r="mask">
+        <img data-zoom src="assets/poster-istanbul.jpeg" alt="OYNA İstanbul posteri — Galata Kulesi ve Boğaziçi Köprüsü kolajı" width="1529" height="2048" loading="lazy">
+      </figure>
+      <div class="contact-body">
+        <div class="rule" data-r="rule"></div>
+        <h6 data-r="up">İletişim</h6>
+        <h2 data-r="up" data-d="90">Tesisini OYNA'ya ekle.</h2>
+        <p class="section-intro" data-r="up" data-d="170">Saha sahipleri için takvim, fiyatlandırma ve rezervasyon onay paneli. Oyuncu, kaleci ve hakem soruları da bu formdan gelir.</p>
+        <form class="contact-form" data-oyna-form novalidate data-endpoint="https://formsubmit.co/ajax/mirackeremcuruksulu@gmail.com">
+          <input type="hidden" name="_subject" value="OYNA sitesi — iletişim formu">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="field"><label for="f-name">Ad Soyad</label><input class="input" id="f-name" name="name" data-req required type="text" autocomplete="name" placeholder="Adınız"></div>
+          <div class="field"><label for="f-mail">E-posta</label><input class="input" id="f-mail" name="email" data-req data-req-mail required type="email" autocomplete="email" placeholder="ornek@eposta.com"></div>
+          <div class="field only-desktop"><label for="f-phone">Telefon</label><input class="input" id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx"></div>
+          <div class="field only-desktop"><label for="f-city">İlçe</label><input class="input" id="f-city" name="city" type="text" placeholder="Kadıköy"></div>
+          <div class="field field-wide">
+            <label id="f-role-label">Kim olarak yazıyorsun?</label>
+            <div class="seg seg-grid" id="f-role" role="radiogroup" aria-labelledby="f-role-label">
+              <label class="seg-opt"><input type="radio" name="role" value="Oyuncu" checked>Oyuncu</label>
+              <label class="seg-opt"><input type="radio" name="role" value="Kaleci / Hakem"><span>Kaleci<span class="only-desktop-inline">&nbsp;/ Hakem</span></span></label>
+              <label class="seg-opt"><input type="radio" name="role" value="Saha sahibi">Saha sahibi</label>
+            </div>
+          </div>
+          <div class="field field-wide"><label for="f-msg">Mesaj</label><textarea class="input" id="f-msg" name="message" data-req required rows="4" placeholder="Tesis adı, ilçe ve saha sayısı gibi bilgileri yazabilirsin."></textarea></div>
+          <div class="form-actions">
+            <button class="btn btn-primary form-submit" data-submit type="submit">Gönder</button>
+            <a class="form-mail only-desktop" href="mailto:destek@oyna.app">destek@oyna.app</a>
+            <span class="form-msg" id="form-msg" data-form-msg role="alert"></span>
+          </div>
+          <span class="form-note only-desktop">Formu göndererek <a href="yasal/kvkk-aydinlatma.html">KVKK aydınlatma metnini</a> okuduğunu kabul edersin.</span>
+          <div class="form-success" data-form-success>
+            <div class="form-success-title">Mesajın alındı.</div>
+            <p>Ekip iş günlerinde dönüş yapar. Acele işler için destek@oyna.app adresini kullanabilirsin.</p>
+          </div>
+          <div class="form-email-row only-mobile">
+            <span class="form-email-label">E-posta</span>
+            <a href="mailto:destek@oyna.app">destek@oyna.app</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="band band-istanbul only-mobile">
+      <img data-par src="assets/poster-istanbul.jpeg" alt="OYNA İstanbul posteri" width="1529" height="2048" loading="lazy">
+    </section>
+
+    <section class="closing">
+      <h2 class="closing-title">
+        <span class="line-mask"><span data-r="line">Saha hazır.</span></span>
+        <span class="line-mask"><span data-r="line">Kadro sende.</span></span>
+      </h2>
+      <div class="closing-actions" data-r="up" data-d="240">
+        <a href="#top" class="btn closing-btn-light">App Store</a>
+        <a href="#top" class="btn closing-btn-dark">Google Play</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">OYNA</span>
+    <a href="yasal/gizlilik.html">Gizlilik Politikası</a>
+    <a href="yasal/kullanim-sartlari.html">Kullanım Şartları</a>
+    <a href="yasal/kvkk-aydinlatma.html">KVKK Aydınlatma</a>
+    <a href="yasal/topluluk-kurallari.html">Topluluk Kuralları</a>
+    <span class="footer-copy">© 2026 OYNA</span>
+  </footer>
+
+</body>
+</html>
