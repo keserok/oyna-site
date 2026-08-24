@@ -12,6 +12,37 @@ python3 -m http.server 4173
 
 Sonra `http://localhost:4173` açılır. (Doğrudan `index.html` çift tıklamak da çalışır; yalnızca Archivo fontu için internet gerekir.)
 
+## Yasal sayfalar — ELLE DÜZENLENMEZ
+
+`yasal/` altındaki 10 HTML dosyası **üretilmiş kopyadır**. Tek kaynak uygulama
+deposundadır:
+
+```
+OYNA/sozlesmeler/oyuncu/*.md   (kanonik metin)
+      ↓  npm run build:legal
+OYNA/public/*.html
+      ↓  node scripts/yasal-esitle.mjs /yol/OYNA
+oyna-site/yasal/*.html
+```
+
+Metin değişecekse **markdown'ı** düzenleyin, sonra iki komutu sırayla koşun.
+Buradaki HTML'i elle düzenlemek sapmaya yol açar.
+
+**Bu kural niye var (24 Ağustos 2026):** site elle tutuluyordu ve kanonik
+metinden sapmıştı. Sapmanın bedeli kozmetik değildi:
+
+- Site, şirketin **iç uyum notlarını yayınlıyordu** — "bu henüz
+  değerlendirilmedi", "teyit edilmelidir" gibi cümleler halka açık yasal
+  sayfada duruyordu. Uygulama deposu bu notları `ic-notlar/` altına taşıyıp
+  üreticide "varsayılan gizli" kuralıyla yasaklamıştı; site o korumanın
+  dışındaydı.
+- **İade modeli tersti:** site "OYNA cüzdanına iade" diyordu. Cüzdan
+  16 Ağustos'ta kalıcı olarak kapatıldı (prensip §2.10); iade **karta** yapılır.
+- İletişim adresi, tarihler ve hesap güvenliği maddesi eskiydi.
+
+`yasal-esitle.mjs` son savunma hattı olarak bu ifadeleri tarar ve bulursa
+kopyalamayı **durdurur**.
+
 ## Yapı
 
 | Yol | İçerik |
